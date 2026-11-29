@@ -1,7 +1,7 @@
 // Données officielles RTE en temps réel par tranche (Actual Generation per Unit)
 const RTE_LIVE_UNITS = {
   "source": "RTE Official API (Actual Generation per Unit)",
-  "updatedAt": "2026-11-29T22:09:34.360719",
+  "updatedAt": "2026-11-29T22:57:38.337039",
   "unitsCount": 57,
   "totalNuclearMW": 46981,
   "stats": {
@@ -18063,7 +18063,7 @@ const RTE_LIVE_UNITS = {
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
-      "outageEndDate": "2026-11-29T18:00:00Z",
+      "outageEndDate": "2026-12-03T23:00:00Z",
       "lastUpdated": "2026-11-29T22:00:00+01:00",
       "history": [
         {
