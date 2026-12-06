@@ -1,7 +1,7 @@
 // Données officielles RTE en temps réel par tranche (Actual Generation per Unit)
 const RTE_LIVE_UNITS = {
   "source": "RTE Official API (Actual Generation per Unit)",
-  "updatedAt": "2026-12-06T22:09:30.513073",
+  "updatedAt": "2026-12-06T22:56:36.264180",
   "unitsCount": 57,
   "totalNuclearMW": 49493,
   "stats": {
