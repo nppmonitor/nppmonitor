@@ -1,9 +1,9 @@
 // Données officielles RTE en temps réel par tranche (Actual Generation per Unit)
 const RTE_LIVE_UNITS = {
   "source": "RTE Official API (Actual Generation per Unit)",
-  "updatedAt": "2026-12-06T15:16:34.599855",
+  "updatedAt": "2026-12-06T16:09:23.192576",
   "unitsCount": 57,
-  "totalNuclearMW": 49274,
+  "totalNuclearMW": 49302,
   "stats": {
     "totalReactors": 57,
     "runningCount": 45,
@@ -26,13 +26,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1295
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -266,16 +261,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1301
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1301
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1295
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1295
@@ -509,14 +504,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1301
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1301
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1297
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -630,6 +625,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1301
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1301
         }
       ]
@@ -648,13 +648,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1292
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -888,16 +883,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1305
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1305
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1292
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1258
@@ -1131,14 +1126,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1305
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1305
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1301
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -1252,6 +1247,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1305
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1305
         }
       ]
@@ -1270,13 +1270,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -1510,16 +1505,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -1753,14 +1748,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -1874,6 +1869,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -1884,21 +1884,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "BLAYAIS",
       "stage": "CP1",
       "eicCode": "17W100P100P0093C",
-      "currentPower": 934,
+      "currentPower": 935,
       "nominalPower": 910,
-      "loadFactor": "102.6",
+      "loadFactor": "102.7",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 928
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -2133,15 +2128,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 934
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 935
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 928
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 928
@@ -2375,14 +2370,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 934
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 935
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 933
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -2497,6 +2492,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 934
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 935
         }
       ]
     },
@@ -2514,13 +2514,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -2754,16 +2749,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 939
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 939
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -2997,14 +2992,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 939
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 939
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -3118,6 +3113,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 939
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 939
         }
       ]
@@ -3136,13 +3136,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 921
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -3376,16 +3371,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 922
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 922
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 921
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 921
@@ -3619,14 +3614,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 922
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 922
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 921
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -3740,6 +3735,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 922
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 922
         }
       ]
@@ -3758,13 +3758,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 904
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -3998,16 +3993,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 904
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 904
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 904
@@ -4241,14 +4236,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 904
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 903
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -4362,6 +4357,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 904
         }
       ]
@@ -4380,13 +4380,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -4620,16 +4615,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -4863,14 +4858,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -4984,6 +4979,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -4994,21 +4994,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "BUGEY",
       "stage": "CP0",
       "eicCode": "17W100P100P00982",
-      "currentPower": 888,
+      "currentPower": 894,
       "nominalPower": 880,
-      "loadFactor": "100.9",
+      "loadFactor": "101.6",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 885
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -5243,15 +5238,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 888
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 894
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 885
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 886
@@ -5485,14 +5480,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 888
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 894
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 890
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -5607,6 +5602,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 888
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 894
         }
       ]
     },
@@ -5616,21 +5616,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "BUGEY",
       "stage": "CP0",
       "eicCode": "17W100P100P01004",
-      "currentPower": 898,
+      "currentPower": 899,
       "nominalPower": 880,
-      "loadFactor": "102.0",
+      "loadFactor": "102.2",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 892
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -5865,15 +5860,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 898
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 899
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 892
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 893
@@ -6107,14 +6102,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 898
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 899
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 897
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -6229,6 +6224,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 898
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 899
         }
       ]
     },
@@ -6246,13 +6246,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1282
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -6486,16 +6481,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1289
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1289
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1282
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1282
@@ -6729,14 +6724,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1289
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1289
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1285
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -6850,6 +6845,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1289
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1289
         }
       ]
@@ -6868,13 +6868,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1008
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -7108,16 +7103,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1273
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1273
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1008
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1009
@@ -7351,14 +7346,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1273
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1273
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1268
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -7472,6 +7467,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1273
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1273
         }
       ]
@@ -7490,13 +7490,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt pour rechargement du combustible et maintenance programmée",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -7730,16 +7725,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -7973,14 +7968,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -8094,6 +8089,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -8104,21 +8104,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "CATTENOM",
       "stage": "P'4",
       "eicCode": "17W100P100P0105V",
-      "currentPower": 1258,
+      "currentPower": 1260,
       "nominalPower": 1300,
-      "loadFactor": "96.8",
+      "loadFactor": "96.9",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1256
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -8353,15 +8348,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1258
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1260
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1256
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1246
@@ -8595,14 +8590,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1258
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1260
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1251
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -8717,6 +8712,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1258
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1260
         }
       ]
     },
@@ -8734,13 +8734,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 755
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -8974,16 +8969,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 902
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 755
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 750
@@ -9217,14 +9212,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 902
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 896
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -9338,6 +9333,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 902
         }
       ]
@@ -9356,13 +9356,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Visite partielle programmée",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -9596,16 +9591,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -9839,14 +9834,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -9960,6 +9955,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -9978,13 +9978,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -10218,16 +10213,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 915
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 915
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 909
@@ -10461,14 +10456,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 915
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 915
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 912
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -10582,6 +10577,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 915
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 915
         }
       ]
@@ -10600,13 +10600,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -10840,16 +10835,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 916
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 916
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 909
@@ -11083,14 +11078,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 916
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 916
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 912
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -11204,6 +11199,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 916
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 916
         }
       ]
@@ -11222,13 +11222,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1497
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -11462,16 +11457,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1504
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1504
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1497
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1497
@@ -11705,14 +11700,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1504
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1504
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1464
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -11826,6 +11821,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1504
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1504
         }
       ]
@@ -11836,21 +11836,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "CHOOZ",
       "stage": "N4",
       "eicCode": "17W100P100P0112Y",
-      "currentPower": 1512,
+      "currentPower": 1511,
       "nominalPower": 1500,
-      "loadFactor": "100.8",
+      "loadFactor": "100.7",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1510
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -12085,15 +12080,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1512
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1511
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1510
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1511
@@ -12327,14 +12322,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1512
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1511
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1511
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -12449,6 +12444,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1512
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1511
         }
       ]
     },
@@ -12458,7 +12458,7 @@ const RTE_LIVE_UNITS = {
       "plantId": "CIVAUX",
       "stage": "N4",
       "eicCode": "17W100P100P0113W",
-      "currentPower": 1520,
+      "currentPower": 1521,
       "nominalPower": 1495,
       "loadFactor": "101.7",
       "status": "RUNNING",
@@ -12466,13 +12466,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1510
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -12707,15 +12702,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1520
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1521
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1510
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1510
@@ -12949,14 +12944,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1520
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1521
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1518
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -13071,6 +13066,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1520
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1521
         }
       ]
     },
@@ -13088,13 +13088,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1487
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -13328,16 +13323,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1498
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1498
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1487
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1489
@@ -13571,14 +13566,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1498
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1498
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1497
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -13692,6 +13687,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1498
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1498
         }
       ]
@@ -13702,21 +13702,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "CRUAS",
       "stage": "CP2",
       "eicCode": "17W100P100P0115S",
-      "currentPower": 843,
+      "currentPower": 840,
       "nominalPower": 915,
-      "loadFactor": "92.1",
+      "loadFactor": "91.8",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -13951,15 +13946,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 843
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 840
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 909
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 910
@@ -14193,14 +14188,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 843
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 840
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 918
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -14315,6 +14310,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 843
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 840
         }
       ]
     },
@@ -14332,13 +14332,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 899
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -14572,16 +14567,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 904
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 899
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 901
@@ -14815,14 +14810,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 904
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 904
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -14936,6 +14931,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 904
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 904
         }
       ]
@@ -14946,21 +14946,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "CRUAS",
       "stage": "CP2",
       "eicCode": "17W100P100P0118M",
-      "currentPower": 903,
+      "currentPower": 893,
       "nominalPower": 915,
-      "loadFactor": "98.7",
+      "loadFactor": "97.6",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -15195,15 +15190,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 903
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 893
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -15437,14 +15432,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 903
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 893
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 879
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -15559,6 +15554,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 903
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 893
         }
       ]
     },
@@ -15576,13 +15576,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 910
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -15816,16 +15811,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 921
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 921
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 910
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 912
@@ -16059,14 +16054,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 921
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 921
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 920
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -16180,6 +16175,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 921
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 921
         }
       ]
@@ -16198,13 +16198,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 889
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -16438,16 +16433,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 894
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 894
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 889
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 889
@@ -16681,14 +16676,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 894
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 894
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 894
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -16802,6 +16797,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 894
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 894
         }
       ]
@@ -16820,13 +16820,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 924
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -17060,16 +17055,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 929
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 929
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 924
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 924
@@ -17303,14 +17298,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 929
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 929
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 925
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -17424,6 +17419,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 929
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 929
         }
       ]
@@ -17442,13 +17442,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 915
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -17682,16 +17677,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 895
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 895
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 915
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 915
@@ -17925,14 +17920,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 895
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 895
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 920
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -18046,6 +18041,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 895
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 895
         }
       ]
@@ -18064,13 +18064,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Rechargement combustible et contrôle générateurs de vapeur",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -18304,16 +18299,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -18547,14 +18542,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -18668,6 +18663,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -18686,13 +18686,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -18926,16 +18921,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -19169,14 +19164,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -19290,6 +19285,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -19308,13 +19308,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1291
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -19548,16 +19543,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1291
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1291
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1291
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1291
@@ -19791,14 +19786,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1291
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1291
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1291
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -19912,6 +19907,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1291
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1291
         }
       ]
@@ -19922,21 +19922,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "GOLFECH",
       "stage": "P'4",
       "eicCode": "17W100P100P0128J",
-      "currentPower": 1298,
+      "currentPower": 1297,
       "nominalPower": 1310,
-      "loadFactor": "99.1",
+      "loadFactor": "99.0",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1288
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -20171,15 +20166,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1298
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1297
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1288
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1288
@@ -20413,14 +20408,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1298
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1297
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1292
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -20535,6 +20530,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1298
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1297
         }
       ]
     },
@@ -20552,13 +20552,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1303
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -20792,16 +20787,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1311
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1311
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1303
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1304
@@ -21035,14 +21030,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1311
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1311
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1305
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -21156,6 +21151,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1311
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1311
         }
       ]
@@ -21174,13 +21174,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -21414,16 +21409,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -21657,14 +21652,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -21778,6 +21773,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -21796,13 +21796,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 900
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -22036,16 +22031,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 902
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 900
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 900
@@ -22279,14 +22274,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 902
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 903
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -22400,6 +22395,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 902
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 902
         }
       ]
@@ -22418,13 +22418,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -22658,16 +22653,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -22901,14 +22896,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -23022,6 +23017,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -23032,21 +23032,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "GRAVELINES",
       "stage": "CP1",
       "eicCode": "17W100P100P0133Q",
-      "currentPower": 950,
+      "currentPower": 949,
       "nominalPower": 910,
-      "loadFactor": "104.4",
+      "loadFactor": "104.3",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 948
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -23281,15 +23276,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 950
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 949
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 948
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 949
@@ -23523,14 +23518,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 950
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 949
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 949
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -23645,6 +23640,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 950
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 949
         }
       ]
     },
@@ -23662,13 +23662,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Arrêt de tranche pour maintenance / rechargement du combustible",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -23902,16 +23897,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -24145,14 +24140,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -24266,6 +24261,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -24284,13 +24284,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 939
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -24524,16 +24519,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 938
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 938
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 939
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 939
@@ -24767,14 +24762,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 938
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 938
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 939
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -24888,6 +24883,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 938
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 938
         }
       ]
@@ -24906,13 +24906,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Visite partielle : renouvellement du combustible, maintenance des générateurs de vapeur et modifications de sûreté",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -25146,16 +25141,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -25389,14 +25384,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -25510,6 +25505,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -25528,13 +25528,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1293
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -25768,16 +25763,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1312
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1312
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1293
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1291
@@ -26011,14 +26006,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1312
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1312
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1309
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -26132,6 +26127,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1312
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1312
         }
       ]
@@ -26150,13 +26150,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1282
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -26390,16 +26385,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1283
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1283
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1282
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1282
@@ -26633,14 +26628,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1283
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1283
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1283
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -26754,6 +26749,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1283
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1283
         }
       ]
@@ -26772,13 +26772,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-planned-stop",
       "reason": "Visite décennale VD4 (contrôles cuve et enceinte)",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -27012,16 +27007,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -27255,14 +27250,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -27376,6 +27371,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
@@ -27386,21 +27386,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "PALUEL",
       "stage": "P4",
       "eicCode": "17W100P100P0141R",
-      "currentPower": 1277,
+      "currentPower": 1279,
       "nominalPower": 1300,
-      "loadFactor": "98.2",
+      "loadFactor": "98.4",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1278
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -27635,15 +27630,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1277
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1279
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1278
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1279
@@ -27877,14 +27872,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1277
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1279
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1279
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -27999,6 +27994,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1277
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1279
         }
       ]
     },
@@ -28008,21 +28008,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "PALUEL",
       "stage": "P4",
       "eicCode": "17W100P100P0142P",
-      "currentPower": 1285,
+      "currentPower": 1286,
       "nominalPower": 1300,
-      "loadFactor": "98.8",
+      "loadFactor": "98.9",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1261
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -28257,15 +28252,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1285
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1286
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1261
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1262
@@ -28499,14 +28494,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1285
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1286
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1285
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -28621,6 +28616,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1285
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1286
         }
       ]
     },
@@ -28630,21 +28630,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "PENLY",
       "stage": "P'4",
       "eicCode": "17W100P100P0143N",
-      "currentPower": 1327,
+      "currentPower": 1329,
       "nominalPower": 1330,
-      "loadFactor": "99.8",
+      "loadFactor": "99.9",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1333
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -28879,15 +28874,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1327
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1329
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1333
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1333
@@ -29121,14 +29116,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1327
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1329
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1332
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -29243,6 +29238,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1327
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1329
         }
       ]
     },
@@ -29252,21 +29252,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "PENLY",
       "stage": "P'4",
       "eicCode": "17W100P100P0144L",
-      "currentPower": 1331,
+      "currentPower": 1332,
       "nominalPower": 1330,
-      "loadFactor": "100.1",
+      "loadFactor": "100.2",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1330
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -29501,15 +29496,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1331
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1332
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1330
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1330
@@ -29743,14 +29738,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1331
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1332
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1332
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -29865,6 +29860,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1331
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1332
         }
       ]
     },
@@ -29874,7 +29874,7 @@ const RTE_LIVE_UNITS = {
       "plantId": "ST_ALBAN",
       "stage": "P4",
       "eicCode": "17W100P100P0145J",
-      "currentPower": 1326,
+      "currentPower": 1325,
       "nominalPower": 1335,
       "loadFactor": "99.3",
       "status": "RUNNING",
@@ -29882,13 +29882,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1325
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -30123,15 +30118,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1326
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1325
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1325
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1325
@@ -30365,14 +30360,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1326
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1325
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1326
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -30487,6 +30482,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1326
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1325
         }
       ]
     },
@@ -30504,13 +30504,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1304
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -30744,16 +30739,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1304
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1304
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 1304
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 1304
@@ -30987,14 +30982,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 1304
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 1304
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 1304
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -31108,6 +31103,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 1304
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 1304
         }
       ]
@@ -31118,21 +31118,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "ST_LAURENT",
       "stage": "CP2",
       "eicCode": "17W100P100P0147F",
-      "currentPower": 826,
+      "currentPower": 866,
       "nominalPower": 915,
-      "loadFactor": "90.3",
+      "loadFactor": "94.6",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": "2026-12-06T15:14:00Z",
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 903
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -31367,15 +31362,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 826
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 866
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 903
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 902
@@ -31609,14 +31604,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 826
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 866
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 898
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -31731,6 +31726,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 826
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 866
         }
       ]
     },
@@ -31740,21 +31740,16 @@ const RTE_LIVE_UNITS = {
       "plantId": "ST_LAURENT",
       "stage": "CP2",
       "eicCode": "17W100P100P0148D",
-      "currentPower": 855,
+      "currentPower": 843,
       "nominalPower": 915,
-      "loadFactor": "93.4",
+      "loadFactor": "92.1",
       "status": "RUNNING",
       "statusLabel": "En production nominale",
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 902
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -31989,15 +31984,15 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 855
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 843
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 902
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 900
@@ -32231,14 +32226,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 855
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 843
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 900
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -32353,6 +32348,11 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 855
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 843
         }
       ]
     },
@@ -32370,13 +32370,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 835
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -32610,16 +32605,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 838
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 838
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 835
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 835
@@ -32853,14 +32848,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 838
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 838
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 837
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -32974,6 +32969,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 838
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 838
         }
       ]
@@ -32992,13 +32992,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 930
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -33232,16 +33227,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 931
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 931
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 930
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 930
@@ -33475,14 +33470,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 931
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 931
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 932
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -33596,6 +33591,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 931
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 931
         }
       ]
@@ -33614,13 +33614,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": "2026-12-08T02:30:00Z",
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 348
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -33854,16 +33849,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 808
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 808
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 348
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 392
@@ -34097,14 +34092,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 808
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 808
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 394
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -34218,6 +34213,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 808
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 808
         }
       ]
@@ -34236,13 +34236,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-running",
       "reason": null,
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 905
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -34476,16 +34471,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 914
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 914
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 905
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 905
@@ -34719,14 +34714,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 914
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 914
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 902
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -34840,6 +34835,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 914
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 914
         }
       ]
@@ -34858,13 +34858,8 @@ const RTE_LIVE_UNITS = {
       "statusClass": "status-commissioning",
       "reason": "Tranche EPR de 3e génération en phase d'essais réseau et montée en puissance par paliers.",
       "outageEndDate": null,
-      "lastUpdated": "2026-12-06T15:00:00+01:00",
+      "lastUpdated": "2026-12-06T16:00:00+01:00",
       "history": [
-        {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
@@ -35098,16 +35093,16 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ],
       "history48h": [
         {
-          "time": "04/12 16h",
-          "date": "2026-12-04T16:00:00+01:00",
-          "power": 0
-        },
-        {
           "time": "04/12 17h",
           "date": "2026-12-04T17:00:00+01:00",
           "power": 0
@@ -35341,14 +35336,14 @@ const RTE_LIVE_UNITS = {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
           "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
+          "power": 0
         }
       ],
       "history24h": [
-        {
-          "time": "05/12 16h",
-          "date": "2026-12-05T16:00:00+01:00",
-          "power": 0
-        },
         {
           "time": "05/12 17h",
           "date": "2026-12-05T17:00:00+01:00",
@@ -35462,6 +35457,11 @@ const RTE_LIVE_UNITS = {
         {
           "time": "06/12 15h",
           "date": "2026-12-06T15:00:00+01:00",
+          "power": 0
+        },
+        {
+          "time": "06/12 16h",
+          "date": "2026-12-06T16:00:00+01:00",
           "power": 0
         }
       ]
